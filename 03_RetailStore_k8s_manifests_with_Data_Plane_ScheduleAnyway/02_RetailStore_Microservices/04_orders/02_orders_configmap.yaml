@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: orders-postgresql
+  namespace: default
+spec:
+  type: ExternalName
+  externalName: orders-postgres-db.cov4sqcue2wd.us-east-1.rds.amazonaws.com
